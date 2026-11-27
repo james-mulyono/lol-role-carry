@@ -84,8 +84,6 @@ Bot leads in most leagues, but mid is level with or ahead of bot in LCSA and PGC
 
 This is consistent with MAR.
 
-TODO: embed the missingness plot (`assets/missingness-league.html`).
-
 ## Hypothesis Testing
 
 **Null hypothesis:** every role is the top damage dealer on its team equally often (20% each).
