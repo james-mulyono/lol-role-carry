@@ -186,4 +186,13 @@ I chose the LCK because it is widely considered the strongest league, and its pl
 
 To run the test, I kept my final model's predictions on the test set fixed and shuffled the LCK / non-LCK labels 5,000 times, recalculating the difference in accuracy each time.
 
+<iframe
+  src="assets/fairness-perm.html"  
+  width="800"
+  height="600"
+  frameborder="0"
+></iframe>
+
+Only about 2% of the shuffled accuracy gaps were as large as the observed gap of 0.033 (red line), which gives the p-value of 0.021.
+
 The model was 74.9% accurate for LCK players and 71.6% for all others, a difference of 3.3 points. The permutation test gave **p = 0.021**, so I reject the null at the 0.05 level, which suggests that the model is somewhat more accurate for LCK players rather than less. The LCK group is small (1,147 test players), so this is modest evidence.
